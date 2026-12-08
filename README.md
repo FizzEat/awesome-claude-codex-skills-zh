@@ -103,6 +103,7 @@
 | [wshobson/agents](https://github.com/wshobson/agents) | 多平台 Agent 插件市场 | 41.5k | Claude Code / Codex / Cursor 等 |
 | [openai/codex-plugin-cc](https://github.com/openai/codex-plugin-cc) | OpenAI 官方出品：在 Claude Code 里直接调用 Codex 做代码审查、委派任务 | 34.5k | Claude Code + Codex |
 | [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) | 为 AI 编码 Agent 打造的 macOS 终端：竖排标签、完成通知 | 28.3k | 通用 |
+| [IMBAwallet/agent-mcp](https://github.com/IMBAwallet/agent-mcp) | MIT 开源 Agent Skill 与托管 MCP：免密钥文档 MCP + Ed25519 预付消费虚拟 Visa/MC 卡、150+ 国家 eSIM、礼品卡与 KYT（零加密提现端点） | MIT | Claude Code / Codex |
 
 ## 工作与学习场景
 

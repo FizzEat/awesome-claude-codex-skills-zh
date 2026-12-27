@@ -61,5 +61,6 @@
 
   {"cat": "lists", "repo": "hesreallyhim/awesome-claude-code", "zh": "英文圈最大的 Claude Code 资源合集", "tools": "Claude Code"},
   {"cat": "lists", "repo": "VoltAgent/awesome-agent-skills", "zh": "1000+ 个 Agent Skill 合集", "tools": "通用"},
-  {"cat": "lists", "repo": "composio-community/awesome-codex-skills", "zh": "Codex Skill 合集", "tools": "Codex"}
+  {"cat": "lists", "repo": "composio-community/awesome-codex-skills", "zh": "Codex Skill 合集", "tools": "Codex"},
+  {"cat": "life", "repo": "Mary4Beauty/mary4beauty-skills", "zh": "从费尔巴赫 Mary4Beauty 工作室的公开网页查询护理项目、价格、初次到访说明和预约链接，预约由客户自行完成。", "tools": "Codex"}
 ]
